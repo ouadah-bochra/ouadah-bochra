@@ -1,4 +1,4 @@
- Hi, I'm Bochra Ouadah 👋
+##  Hi, I'm Bochra Ouadah 👋
 
 - 🌱 Learning web development & AI-assisted coding
 - 🎯 Building small, clean projects — one at a time
