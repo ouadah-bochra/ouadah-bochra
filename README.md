@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Bochra Ouadah 👋
 
-<!--
-**ouadah-bochra/ouadah-bochra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 Learning web development and AI-assisted coding
+🎯 Building small, clean projects — one at a time
+💬 العربية · Français · English
 
-Here are some ideas to get you started:
+## 🚀 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is |
+|---|---|
+| [Todo List](https://ouadah-bochra.github.io/todo/) | A colorful to-do app built with HTML, CSS & JavaScript |
+
+## 🛠️ Tools I use
+
+`HTML` `CSS` `JavaScript` `Git` `GitHub` `OpenCode`
+
+## 📫 Find me
+
+- GitHub: [@ouadah-bochra](https://github.com/ouadah-bochra)
